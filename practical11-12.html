@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read practical articles about healthy cooking and everyday recipes.">
+  <title>Fresh Table | Blog</title>
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal stylesheet -->
+  <style>
+    /* ID selectors have higher specificity than class selectors */
+    #featured-post {
+      background-color: #fff3d6;
+      border-left: 5px solid #e58b2a;
+    }
+
+    /* This rule overrides the external .post-title rule */
+    .post-title {
+      color: #245c48;
+    }
+
+    /* This element selector is overridden by more specific rules */
+    h2 {
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Fresh Table</h1>
+    <p>Simple ideas for better everyday cooking</p>
+  </header>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="#">Home</a>
+    <a href="#">Recipes</a>
+    <a href="#">About</a>
+  </nav>
+
+  <main class="blog-layout">
+    <section aria-labelledby="blog-heading">
+      <h2 id="blog-heading">Latest from the Blog</h2>
+
+      <article id="featured-post" class="post">
+        <p class="category">Featured</p>
+        <h2 class="post-title">Five Easy Ways to Add More Vegetables</h2>
+        <p class="post-meta">By Jamie Lee · March 12, 2026</p>
+        <p>
+          Small changes can make meals brighter and more nourishing.
+          Try adding seasonal vegetables to soups, pasta, and quick lunches.
+        </p>
+        <!-- Inline style takes precedence for this property -->
+        <a class="read-more" href="#" style="color: #a33a20;">Read the article</a>
+      </article>
+
+      <article class="post">
+        <p class="category">Recipes</p>
+        <h2 class="post-title">A Weeknight Lentil Soup</h2>
+        <p class="post-meta">By Morgan Patel · March 8, 2026</p>
+        <p>
+          This comforting soup uses pantry staples and is easy to adapt
+          with the vegetables you have on hand.
+        </p>
+        <a class="read-more" href="#">Read the article</a>
+      </article>
+    </section>
+
+    <aside class="sidebar">
+      <h2>About the Blog</h2>
+      <p>Fresh Table shares approachable recipes and practical cooking tips.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Fresh Table</p>
+  </footer>
+</body>
+</html>

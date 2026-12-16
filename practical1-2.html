@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client-Server Architecture and HTTP</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Client-Server Architecture and HTTP</h1>
+        <p>
+            Understanding how clients and servers communicate
+            over the internet.
+        </p>
+
+        <nav>
+            <a href="#architecture">Client-Server Architecture</a> |
+            <a href="#http">HTTP Requests and Responses</a> |
+            <a href="#devtools">Browser Developer Tools</a> |
+            <a href="#observation">Observation</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Client Server Architecture -->
+        <section id="architecture">
+            <h2>1. What is Client-Server Architecture?</h2>
+
+            <p>
+                Client-Server Architecture is a network model in which
+                a client requests services or information from a server.
+                The server processes the request and sends a response
+                back to the client.
+            </p>
+
+            <h3>Components of Client-Server Architecture</h3>
+
+            <ul>
+                <li><strong>Client:</strong> A device or application
+                    that requests information, such as a web browser.</li>
+
+                <li><strong>Server:</strong> A computer or software
+                    that receives requests and provides responses.</li>
+
+                <li><strong>Network:</strong> Connects the client
+                    and server through the internet.</li>
+            </ul>
+
+            <h3>How Does It Work?</h3>
+
+            <ol>
+                <li>The user enters a website URL in the browser.</li>
+                <li>The browser sends a request to the web server.</li>
+                <li>The server processes the request.</li>
+                <li>The server sends the requested information.</li>
+                <li>The browser displays the webpage to the user.</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- HTTP Section -->
+        <section id="http">
+            <h2>2. What is HTTP?</h2>
+
+            <p>
+                HTTP stands for Hypertext Transfer Protocol.
+                It is a communication protocol used by web browsers
+                and web servers to exchange information.
+            </p>
+
+            <h3>HTTP Request</h3>
+
+            <p>
+                An HTTP request is a message sent by the client
+                (browser) to the server to request a resource
+                or perform an action.
+            </p>
+
+            <p>Common HTTP request methods include:</p>
+
+            <ul>
+                <li><strong>GET:</strong> Retrieves information from a server.</li>
+                <li><strong>POST:</strong> Sends data to a server.</li>
+                <li><strong>PUT:</strong> Updates an existing resource.</li>
+                <li><strong>DELETE:</strong> Requests deletion of a resource.</li>
+            </ul>
+
+            <h3>HTTP Response</h3>
+
+            <p>
+                An HTTP response is the message sent by the server
+                back to the client after processing a request.
+                It contains a status code, headers, and sometimes
+                a response body.
+            </p>
+
+            <h3>Common HTTP Status Codes</h3>
+
+            <ul>
+                <li><strong>200 OK:</strong> Request was successful.</li>
+                <li><strong>301 Moved Permanently:</strong> Resource has moved.</li>
+                <li><strong>400 Bad Request:</strong> Invalid request.</li>
+                <li><strong>404 Not Found:</strong> Requested resource was not found.</li>
+                <li><strong>500 Internal Server Error:</strong> Server encountered an error.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Developer Tools Section -->
+        <section id="devtools">
+            <h2>3. Browser Developer Tools</h2>
+
+            <p>
+                Browser Developer Tools are built-in tools available
+                in browsers such as Google Chrome, Firefox, and Edge.
+                They help developers inspect webpages, debug code,
+                and monitor network communication.
+            </p>
+
+            <h3>How to Open Developer Tools</h3>
+
+            <ol>
+                <li>Open Google Chrome.</li>
+                <li>Visit any website.</li>
+                <li>Right-click on the webpage.</li>
+                <li>Select Inspect.</li>
+                <li>Click on the Network tab.</li>
+                <li>Reload the webpage to observe network activity.</li>
+            </ol>
+
+            <h3>What Can We Observe?</h3>
+
+            <ul>
+                <li>Request URL: Address of the requested resource.</li>
+                <li>Request Method: GET, POST, PUT, etc.</li>
+                <li>Status Code: Indicates the result of the request.</li>
+                <li>Response Headers: Information sent by the server.</li>
+                <li>Request Headers: Information sent by the browser.</li>
+                <li>Response: Data received from the server.</li>
+                <li>Time: How long the request takes.</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Observation Section -->
+        <section id="observation">
+            <h2>4. Observation of HTTP Requests and Responses</h2>
+
+            <p>
+                Using the Network tab in Browser Developer Tools,
+                we can observe how a browser communicates with a server.
+            </p>
+
+            <h3>Example Observation</h3>
+
+            <table border="1" cellpadding="10">
+                <tr>
+                    <th>Property</th>
+                    <th>Observation</th>
+                </tr>
+
+                <tr>
+                    <td>Request Method</td>
+                    <td>GET</td>
+                </tr>
+
+                <tr>
+                    <td>Request URL</td>
+                    <td>https://example.com/</td>
+                </tr>
+
+                <tr>
+                    <td>Status Code</td>
+                    <td>200 OK</td>
+                </tr>
+
+                <tr>
+                    <td>Protocol</td>
+                    <td>HTTPS</td>
+                </tr>
+
+                <tr>
+                    <td>Response Type</td>
+                    <td>HTML Document</td>
+                </tr>
+            </table>
+
+            <p>
+                This example shows a successful request where the
+                browser requests a webpage and the server returns
+                an HTML document.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Conclusion -->
+        <section id="conclusion">
+            <h2>5. Conclusion</h2>
+
+            <p>
+                Client-Server Architecture is the foundation of
+                web communication. HTTP allows clients and servers
+                to exchange requests and responses. Browser Developer
+                Tools make it possible to observe this communication
+                and understand how websites work internally.
+            </p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Client-Server Architecture Learning Page</p>
+        <p>Created for Educational Purposes.</p>
+    </footer>
+
+</body>
+</html>

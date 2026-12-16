@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Fresh Table | Products and Contact</title>
+  <meta name="description" content="Browse our products and contact Fresh Table with questions or feedback.">
+  <meta name="keywords" content="products, shop, contact, Fresh Table">
+  <meta name="author" content="Fresh Table">
+
+  <!-- Embedded favicon: no separate file required -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23245c48'/%3E%3Ctext x='32' y='46' font-size='44' text-anchor='middle' fill='white'%3EF%3C/text%3E%3C/svg%3E">
+
+  <style>
+    body {
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 0 16px;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #26332d;
+    }
+
+    h1, h2 {
+      color: #245c48;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 4px;
+    }
+
+    th, td {
+      border: 1px solid #999;
+      padding: 10px;
+    }
+
+    th {
+      background-color: #e5eee8;
+      text-align: left;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 450px;
+      padding: 8px;
+    }
+
+    fieldset {
+      max-width: 450px;
+      margin: 16px 0;
+    }
+
+    button {
+      padding: 10px 18px;
+      color: white;
+      background-color: #245c48;
+      border: 0;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Fresh Table</h1>
+    <p>Browse our products or send us a message.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="products-heading">
+      <h2 id="products-heading">Product List</h2>
+
+      <table>
+        <caption>Featured products and prices</caption>
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">Category</th>
+            <th scope="col" class="center">Price</th>
+            <th scope="col" class="center">Availability</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Everyday Backpack</td>
+            <td>Accessories</td>
+            <td class="center">$49.00</td>
+            <td class="center">In stock</td>
+          </tr>
+          <tr>
+            <td>Water Bottle</td>
+            <td>Travel</td>
+            <td class="center">$24.00</td>
+            <td class="center">In stock</td>
+          </tr>
+          <tr>
+            <td>Desk Lamp</td>
+            <td>Home</td>
+            <td class="center">$36.00</td>
+            <td class="center">Limited</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+
+      <form action="#" method="post">
+        <p>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <fieldset>
+          <legend>What is your message about?</legend>
+          <label><input type="radio" name="reason" value="product" required> Product question</label><br>
+          <label><input type="radio" name="reason" value="order"> Order help</label><br>
+          <label><input type="radio" name="reason" value="other"> Other</label>
+        </fieldset>
+
+        <p>
+          <label for="product">Select a product:</label><br>
+          <select id="product" name="product">
+            <option value="">Choose one</option>
+            <option value="backpack">Everyday Backpack</option>
+            <option value="bottle">Water Bottle</option>
+            <option value="lamp">Desk Lamp</option>
+          </select>
+        </p>
+
+        <p>
+          <label>
+            <input type="checkbox" name="updates" value="yes">
+            I’d like to receive product updates
+          </label>
+        </p>
+
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </p>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling and Box Model</title>
+
+    <style>
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 20px;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+            background-color: lightblue;
+            padding: 15px;
+            border: 2px solid navy;
+        }
+
+        h2 {
+            color: darkgreen;
+            text-decoration: underline;
+        }
+
+        p {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* CSS Box Model */
+        .box {
+            background-color: lightyellow;
+            border: 3px solid orange;
+            padding: 20px;
+            margin: 20px;
+            width: 250px;
+        }
+
+        /* CSS Units */
+        .em-box {
+            font-size: 20px;
+            padding: 2em;
+            background-color: lightgreen;
+            margin-bottom: 15px;
+        }
+
+        .rem-box {
+            font-size: 1.5rem;
+            padding: 1rem;
+            background-color: lightpink;
+            margin-bottom: 15px;
+        }
+
+        .percent-box {
+            width: 70%;
+            background-color: lightblue;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        .px-box {
+            width: 250px;
+            padding: 15px;
+            background-color: lightcoral;
+            border: 2px solid red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Styling and Box Model</h1>
+
+    <h2>1. Text Formatting</h2>
+    <p>This paragraph demonstrates CSS text formatting, font size,
+       font family, text colour and line spacing.</p>
+
+    <p style="font-weight: bold; font-style: italic; text-align: center;">
+        This is bold, italic and center-aligned text.
+    </p>
+
+    <h2>2. Background Colors, Borders and Spacing</h2>
+    <div class="box">
+        This box demonstrates background colour, border, padding and margin.
+    </div>
+
+    <h2>3. CSS Units Demonstration</h2>
+
+    <div class="em-box">
+        This box uses em units for padding.
+    </div>
+
+    <div class="rem-box">
+        This box uses rem units for font size and padding.
+    </div>
+
+    <div class="percent-box">
+        This box uses percentage (%) for width.
+    </div>
+
+    <div class="px-box">
+        This box uses pixels (px) for width and padding.
+    </div>
+
+</body>
+</html>

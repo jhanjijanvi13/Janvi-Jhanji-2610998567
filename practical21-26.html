@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Interactive Effects</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f0f4f8;
+            padding: 30px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        /* Hover effect */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            transform: scale(1.1);
+        }
+
+        /* Active effect */
+        button:active {
+            background-color: red;
+            transform: scale(0.95);
+        }
+
+        /* Before pseudo-element */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After pseudo-element */
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Image animation */
+        img {
+            width: 200px;
+            margin-top: 25px;
+            border-radius: 15px;
+            animation: fade 3s infinite alternate;
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0.3;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Interactive Effects</h1>
+
+    <h2>Welcome to My Website</h2>
+
+    <p>Move your mouse over the button to see the effect.</p>
+
+    <button>Click Me</button>
+
+    <br>
+
+    <img src="https://picsum.photos/300/200" alt="Animated Image">
+
+</body>
+</html>
